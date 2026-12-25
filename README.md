@@ -1,5 +1,7 @@
 # Claimed
 
+Claimed is a lost property web app built by a team of seven for our third-year group project at Maynooth University. I mainly worked on the frontend: I designed the wireframes in Figma and built the home page and most of the staff and admin pages in plain HTML, CSS and JavaScript. I also did some of the backend, building on my teammates' work. I added the check that limits staff routes to logged-in users from the right venue, the match scores staff see, and the step for marking an item as returned. I also worked on replies to customer messages and made item expiry follow each venue's own settings. The app runs on Node.js and Express with a MongoDB database.
+
 ## Description
 Claimed is a dynamic application designed around handling lost items in a venue, bar, or other public places where crowds would gather. An item can be a phone, wallet, keys, jacket, id, or other.
 - Client would submit a report of an item they have lost from a venue.
